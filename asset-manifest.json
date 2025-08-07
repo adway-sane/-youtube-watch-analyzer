@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/-youtube-watch-analyzer/static/css/main.bb217ab2.css",
+    "main.js": "/-youtube-watch-analyzer/static/js/main.37ea05a8.js",
+    "static/js/453.30256b6e.chunk.js": "/-youtube-watch-analyzer/static/js/453.30256b6e.chunk.js",
+    "index.html": "/-youtube-watch-analyzer/index.html",
+    "main.bb217ab2.css.map": "/-youtube-watch-analyzer/static/css/main.bb217ab2.css.map",
+    "main.37ea05a8.js.map": "/-youtube-watch-analyzer/static/js/main.37ea05a8.js.map",
+    "453.30256b6e.chunk.js.map": "/-youtube-watch-analyzer/static/js/453.30256b6e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bb217ab2.css",
+    "static/js/main.37ea05a8.js"
+  ]
+}
