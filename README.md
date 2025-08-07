@@ -2,6 +2,15 @@
 
 A modern, privacy-focused web application that analyzes your YouTube watch history from Google Takeout and provides insightful visualizations of your viewing patterns.
 
+## 🌐 **[🚀 Try the Live Demo](https://adway-sane.github.io/-youtube-watch-analyzer)**
+
+[![YouTube Watch History Analyzer](https://img.shields.io/badge/Demo-Live%20Application-red?style=for-the-badge&logo=youtube&logoColor=white)](https://adway-sane.github.io/-youtube-watch-analyzer)
+
+[![GitHub Pages](https://img.shields.io/badge/Deployed%20on-GitHub%20Pages-blue?style=flat-square&logo=github)](https://adway-sane.github.io/-youtube-watch-analyzer)
+[![React](https://img.shields.io/badge/Built%20with-React-61DAFB?style=flat-square&logo=react)](https://reactjs.org/)
+[![Chart.js](https://img.shields.io/badge/Charts-Chart.js-FF6384?style=flat-square&logo=chart.js)](https://www.chartjs.org/)
+[![Privacy First](https://img.shields.io/badge/Privacy-First-green?style=flat-square&logo=shield)](https://adway-sane.github.io/-youtube-watch-analyzer)
+
 ![YouTube Watch History Analyzer](https://via.placeholder.com/800x400/ff0000/ffffff?text=YouTube+Watch+History+Analyzer)
 
 ## ✨ Features
@@ -17,13 +26,13 @@ A modern, privacy-focused web application that analyzes your YouTube watch histo
 ## 🚀 Quick Start
 
 ### Option 1: Use the Live Demo
-Visit the live application at: [Your deployed URL here]
+Visit the live application at: **[https://adway-sane.github.io/-youtube-watch-analyzer](https://adway-sane.github.io/-youtube-watch-analyzer)**
 
 ### Option 2: Run Locally
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/youtube-watch-analyzer.git
+   git clone https://github.com/adway-sane/-youtube-watch-analyzer.git
    cd youtube-watch-analyzer
    ```
 
@@ -152,7 +161,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you encounter any issues or have questions:
 
-1. Check the [Issues](https://github.com/yourusername/youtube-watch-analyzer/issues) page
+1. Check the [Issues](https://github.com/adway-sane/-youtube-watch-analyzer/issues) page
 2. Create a new issue with detailed information
 3. Include your browser information and any error messages
 
