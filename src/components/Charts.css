@@ -1,0 +1,36 @@
+.chart-container {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+  height: 400px;
+  position: relative;
+}
+
+.chart-container.small {
+  height: 300px;
+  margin-bottom: 1rem;
+}
+
+.patterns-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .patterns-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .chart-container {
+    height: 350px;
+    padding: 1rem;
+  }
+  
+  .chart-container.small {
+    height: 280px;
+  }
+}
