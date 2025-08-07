@@ -2,7 +2,7 @@
   "name": "youtube-watch-analyzer",
   "version": "0.1.0",
   "private": true,
-  "homepage": ".",
+  "homepage": "https://adway-sane.github.io/-youtube-watch-analyzer",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.6.4",
@@ -41,5 +41,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
